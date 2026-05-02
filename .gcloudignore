@@ -1,0 +1,11 @@
+.gcloudignore
+.git
+.gitignore
+node_modules
+src
+public
+*.config.js
+package.json
+package-lock.json
+# Ensure dist is NOT ignored
+!dist
